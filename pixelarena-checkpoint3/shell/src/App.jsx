@@ -1,7 +1,6 @@
 import React, { Suspense, lazy } from 'react';
 import './App.css';
-//Navbar car expose sur ./src/components/Navbar
-let HeaderComponent = import('mfe-header/Navbar')
+const HeaderComponent = lazy(() => import('mfeHeader/Navbar'));
 
 // Fallback pendant le chargement
 function HeaderFallback() {
